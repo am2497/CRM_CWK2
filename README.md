@@ -1,4 +1,3 @@
-# CRM_CWK2
+# CRM & CM with Business Intelligence – Individual Coursework Case Study
 
-CRM & CM With Business Intelligence Individual Coursework Case Study
-Predictive Modelling and Change Management in Financial Technology
+## Market Analysis and Stock Segmentation Using RFM
