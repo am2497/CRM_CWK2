@@ -1,3 +1,3 @@
 # CRM & CM with Business Intelligence – Individual Coursework Case Study
 
-## Market Analysis and Stock Segmentation Using RFM
+## Predictive Modelling and Change Management in Financial Technology
